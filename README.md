@@ -1,7 +1,7 @@
 # ✂️ Code Separator
 
 Web Utility ฝั่ง Client-Side สำหรับแยกข้อความยาวๆ Token หรือชุดโค้ด ให้กลายเป็น Card ย่อยที่กดคัดลอกไปใช้งานต่อได้ทันที พัฒนาด้วย Vanilla JavaScript และ Modern Web APIs โดยไม่พึ่งพา Library หรือ Build Tools ภายนอก
-![Code Separator Preview](./assets/preview.png)
+
 ## 🚀 Features
 
 * **Regex-Based Splitting:** แยกข้อความด้วย Regular Expression (`/\s+/`) รองรับทั้ง Space, Tab และการขึ้นบรรทัดใหม่ พร้อมกรองค่าว่างทิ้งด้วย `.filter(Boolean)`
@@ -22,3 +22,4 @@ Web Utility ฝั่ง Client-Side สำหรับแยกข้อคว�
 1. Clone Repository:
    ```bash
    git clone [https://github.com/your-username/code-separator.git](https://github.com/your-username/code-separator.git)
+![Code Separator Preview](./assets/preview.png)
